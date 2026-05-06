@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Réservation de Service</title>
+  <link rel="stylesheet" href="mec.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="home.html">AutoMob - Mécanicien</a> |
+      <a href="home.html">Accueil</a> |
+      <a href="services.html">Services</a> |
+      <a href="booking.html">Réservation</a> |
+      <a href="mailto:contact@automob.co.in">contact@automob.co.in</a>
+    </nav>
+    <hr>
+  </header>
+  <main>
+    <h2>Formulaire de Réservation</h2>
+    <form action="appointment.html" method="post" autocomplete="off">
+      <label>Nom complet :</label>
+      <input type="text" name="nom" required>
+      
+      <label>Email :</label>
+      <input type="email" name="email" required>
+      
+      <label>Type de service :</label>
+      <select name="service" required>
+        <option value="">-- Choisissez --</option>
+        <option>Maintenance Préventive</option>
+        <option>Réparation Carrosserie</option>
+        <option>Soins Voiture</option>
+      </select>
+      
+      <label>Date souhaitée :</label>
+      <input type="date" name="date" required>
+      
+      <button type="submit">Prendre rendez-vous</button>
+    </form>
+  </main>
+  <footer>
+    <hr>
+    <p>&copy; 2025 AutoMob - Mécanicien</p>
+  </footer>
+</body>
+</html>
